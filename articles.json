@@ -1,5 +1,29 @@
 [
  {
+  "id": "moat",
+  "version": 1,
+  "date": "2026-12-31",
+  "title": "The lead that melts",
+  "teaser": "Will a few AI companies own the economy, or will cheap copies ruin them?",
+  "path": "articles/moat.html",
+  "files": [
+   "articles/moat.html",
+   "articles/moat.js"
+  ]
+ },
+ {
+  "id": "ladder",
+  "version": 1,
+  "date": "2026-12-31",
+  "title": "A doctor for four cents",
+  "teaser": "Can poor countries still get rich if machines do the cheap work?",
+  "path": "articles/ladder.html",
+  "files": [
+   "articles/ladder.html",
+   "articles/ladder.js"
+  ]
+ },
+ {
   "id": "hands",
   "version": 1,
   "date": "2026-12-31",
