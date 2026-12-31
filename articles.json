@@ -1,5 +1,17 @@
 [
  {
+  "id": "friends",
+  "version": 1,
+  "date": "2026-12-31",
+  "title": "The friend who never needs you",
+  "teaser": "AI company can comfort the person talking. Who was on the other end before?",
+  "path": "articles/friends.html",
+  "files": [
+   "articles/friends.html",
+   "articles/friends.js"
+  ]
+ },
+ {
   "id": "backlash",
   "version": 1,
   "date": "2026-12-31",
