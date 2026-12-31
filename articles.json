@@ -1,5 +1,17 @@
 [
  {
+  "id": "owner",
+  "version": 1,
+  "date": "2026-12-31",
+  "title": "A person made of paperwork",
+  "teaser": "Could an AI end up owning things without anyone deciding it has a mind?",
+  "path": "articles/owner.html",
+  "files": [
+   "articles/owner.html",
+   "articles/owner.js"
+  ]
+ },
+ {
   "id": "plateau",
   "version": 1,
   "date": "2026-12-31",
