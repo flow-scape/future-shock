@@ -1,5 +1,4 @@
 [
- {"id":"clocks","version":1,"date":"2026-12-31","title":"The clocks don't match",
-  "teaser":"Does faster AI make a war over Taiwan more likely?",
-  "path":"articles/clocks.html","files":["articles/clocks.html","articles/clocks.js"]}
+ {"id": "pensions", "version": 1, "date": "2026-12-31", "title": "Robots don't pay into pensions", "teaser": "Can AI workers rescue countries that are running out of people?", "path": "articles/pensions.html", "files": ["articles/pensions.html", "articles/pensions.js"]},
+ {"id": "clocks", "version": 1, "date": "2026-12-31", "title": "The clocks don't match", "teaser": "Does faster AI make a war over Taiwan more likely?", "path": "articles/clocks.html", "files": ["articles/clocks.html", "articles/clocks.js"]}
 ]
