@@ -1,5 +1,41 @@
 [
  {
+  "id": "takeoff",
+  "version": 1,
+  "date": "2026-12-31",
+  "title": "The slowest step sets the pace",
+  "teaser": "If AI helps build better AI, what stops it running away?",
+  "path": "articles/takeoff.html",
+  "files": [
+   "articles/takeoff.html",
+   "articles/takeoff.js"
+  ]
+ },
+ {
+  "id": "cons",
+  "version": 1,
+  "date": "2026-12-31",
+  "title": "The victim presses the button",
+  "teaser": "Could an AI con us, and would we need to know?",
+  "path": "articles/cons.html",
+  "files": [
+   "articles/cons.html",
+   "articles/cons.js"
+  ]
+ },
+ {
+  "id": "after-xi",
+  "version": 1,
+  "date": "2026-12-31",
+  "title": "What a funeral can't end",
+  "teaser": "When a dictator dies, the regime usually survives. So why did China change so much after Mao?",
+  "path": "articles/after-xi.html",
+  "files": [
+   "articles/after-xi.html",
+   "articles/after-xi.js"
+  ]
+ },
+ {
   "id": "freedom",
   "version": 1,
   "date": "2026-12-31",
