@@ -4,7 +4,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#0b545d"><title>Free power, idle machines</title>
 <link rel="stylesheet" href="../style.css"><link rel="manifest" href="../manifest.webmanifest"><link rel="icon" href="../icons/192.png"></head>
-<body data-id="watts" data-version="1">
+<body data-id="watts" data-version="2">
 <header class="hero"><div class="in"><a href="../">← All articles</a><h1>Free power, idle machines</h1><p>If energy cost nothing, what would actually get cheap?</p></div></header>
 <main>
 
@@ -45,26 +45,28 @@
 <section id="idle" class="pale"><div class="in"><h2>The trouble with a free lunch at noon</h2>
 <p>Take a machine that splits water to make hydrogen, a raw material for fertilizer. It's mostly an electricity-eater, so it ought to love free power.</p>
 <div class="fig"><h3>The Idle Machine</h3>
-<p>The cost of a kilogram of hydrogen from the same machine, used two ways. <b>The shorter bar wins.</b> Try making the machine cheaper.</p>
+<p>The cost of a kilogram of hydrogen from the same machine, used three ways. <b>The shorter bar wins.</b> Try making the machine cheaper.</p>
 <div class="gap">Free power, some hours <b id="fv"></b><div class="tr"><i id="fb" class="hot"></i></div></div>
 <div class="gap">Paid power, nearly all year <b id="dv"></b><div class="tr"><i id="db"></i></div></div>
+<div class="gap">Both: free when it's free, paid the rest <b id="xv"></b><div class="tr"><i id="xb"></i></div></div>
 <p class="out" id="iout" aria-live="polite"></p>
 <label for="ma">Price of the machine<output id="mao"></output><input type="range" id="ma" min="100" max="2500" step="50" value="2200"></label>
 <label for="hr">Hours a year with free power<output id="hro"></output><input type="range" id="hr" min="250" max="4000" step="250" value="1000"></label>
 <label for="po">Price of paid power<output id="poo"></output><input type="range" id="po" min="10" max="120" step="5" value="60"></label>
 <details><summary>Assumptions and method</summary>
 <p><b>Machine:</b> the International Energy Agency puts the installed price at <a href="https://www.iea.org/files/87b916e3-4dc8-422b-be82-f5ffebe543ff/GlobalHydrogenReview2026_AssumptionsAnnex.pdf">$1,920 to $2,500 per kilowatt</a> as a 2025 world average, and $550 to $1,100 in China. I start at $2,200. Efficiency (63%) and upkeep (3% of the price a year) are the agency's too.</p>
-<p><b>My choices:</b> the machine is paid off over 20 years at 8% a year. "Nearly all year" means 8,000 hours. The $60 power price and the 1,000 free hours are guesses.</p>
+<p><b>My choices:</b> the machine is paid off over 20 years at 8% a year. "Nearly all year" means 8,000 hours. The third bar uses every free hour and buys power for the rest of the 8,000. The $60 power price and the 1,000 free hours are guesses.</p>
 <p><b>Left out:</b> water, storage, and replacing worn parts. Worn parts hurt the busy machine more, adding perhaps 40 cents to its $5.09. Chinese machines are slightly less efficient, which I ignore.</p></details></div>
 <p>At my starting settings, hydrogen from free power costs three times as much as hydrogen from power you pay for. The free electricity saves about $3 a kilogram. The idleness costs about $13.</p>
-<p>Now slide the machine down to about $500 per kilowatt. The two bars draw level. Below that, free power wins, and you can afford to waste the night.</p>
-<p>China's cheapest machines are already near that line. The boom, if it comes, would be set off by a cheap, slightly crude machine, not by cheaper power alone.</p>
+<p>A real plant would do both: use the free hours and buy power for the rest. By my sums that gives about $4.69 a kilogram, against $5.09 with no free power. So free hours help, but they can't carry the machine alone.</p>
+<p>Now slide the machine down to about $500 per kilowatt. The first two bars draw level. Below that, running only on free power beats paying for it all, and you can afford to waste the night.</p>
+<p>China's cheapest machines are already near that line, if paid power costs $60. At $40 the line drops to about $350. And once machines are that cheap, power is most of the bill: in China it's reported to be <a href="https://www.news.cn/tech/20260408/e4fc40c57e604b0fa5987d47de508a6b/c.html">60 to 70% of the cost</a> (in Chinese, from state media quoting an equipment seller). So a boom would need both: a cheap, slightly crude machine first, then cheap power.</p>
 <p>Fossil fuel stays a tough rival, though. Hydrogen from American natural gas sold for <a href="https://css.umich.edu/sites/default/files/2026-08/CSS23-07_1.pdf">about $1 a kilogram</a> in 2025, if nobody charges for the carbon.</p>
 </div></section>
 
 <section id="fusion"><div class="in"><h2>Fusion sells steadiness, not freeness</h2>
 <p>In 1954 the head of America's Atomic Energy Commission predicted electricity "too cheap to meter". He <a href="https://www.nrc.gov/reading-rm/basic-ref/students/history-101/too-cheap-to-meter">meant ordinary nuclear power</a>, says a historian at the US nuclear regulator, not fusion as defenders later claimed. Even the power companies of the day didn't believe him.</p>
-<p>The fuel was never the expensive part. Sunlight is free too. Commonwealth Fusion Systems, a leading fusion company, is reported to be aiming for <a href="https://www.techspot.com/news/113884-fusion-startups-keep-promising-power-plants-after-raising.html">about $50 a megawatt-hour</a>. That's a fine price, not a revolution.</p>
+<p>The fuel was never the expensive part. Sunlight is free too. Commonwealth Fusion Systems, a leading fusion company, is reported to be aiming for <a href="https://www.techspot.com/news/113884-fusion-startups-keep-promising-power-plants-after-raising.html">about $50 a megawatt-hour</a>. That's a fine price, not a revolution. And the same report quotes a leading fusion scientist, Princeton's Steven Cowley, who expects commercial plants closer to mid-century.</p>
 <p>Its test machine is about 80% built, says its boss, who expects it to show <a href="https://utilitydive.com/news/what-a-billion-dollar-funding-means-for-commonwealth-fusion-systems-and-its/828515">more energy out than in</a> during 2027. Its first power plant is due in the early 2030s, the same target it <a href="https://www.aip.org/fyi/2021/fusion-energy-advocates-press-case-federal-backing">gave in 2021</a>. A rival, Helion, has softened its promise. It had said its first plant would make electricity by 2028. Now it promises "initial operations" then, with <a href="https://www.axios.com/local/seattle/2026/09/28/helion-energy-orion-fusion-microsoft-commercial-power-altman">full power unlikely before 2029 or 2030</a>.</p>
 <p>But look at the last figure again. A plant that runs all night keeps expensive machines busy. That's the honest case for fusion, for ordinary nuclear and for gas.</p>
 <p>Solar's answer is batteries. The think tank Ember, which favors clean power, estimated in late 2025 that moving half a solar farm's output into the night lifts its cost <a href="https://ember-energy.org/latest-updates/batteries-now-cheap-enough-to-deliver-solar-when-it-is-needed/">from $43 to about $76</a> a megawatt-hour, outside China and the US. That's cheap, not free. And the slide isn't guaranteed: battery racks for the grid got <a href="https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/">23% dearer in 2026</a>, partly because so many people wanted them.</p>
@@ -79,10 +81,10 @@
 
 <section id="heat"><div class="in"><h2>Would we use endless amounts?</h2>
 <p>Energy use per American rose by almost half between 1950 and 1970. Then the climb nearly stopped. By 2000 it was only slightly higher, and in 2025 it was <a href="https://www.eia.gov/TOTALENERGY/data/monthly/pdf/sec1_19.pdf">about 12% lower than in 1970</a>. Dear oil, better engines and factories moving abroad probably all played a part. But there's also only so much driving and heating a person wants.</p>
-<p>If something did restart the climb, physics has the last word. All the energy we use ends up as heat. The physicist Tom Murphy worked out that growth of 2.3% a year would <a href="https://tmurphy.physics.ucsd.edu/papers/limits-econ-final.pdf">heat Earth's surface to boiling point</a> in just over 400 years, whatever the source, fusion included. By my own simple sum, waste heat alone would add about 1°C in roughly 200.</p>
+<p>If something did restart the climb, physics has the last word. All the energy we use ends up as heat. The physicist Tom Murphy worked out that growth of 2.3% a year would <a href="https://tmurphy.physics.ucsd.edu/papers/limits-econ-final.pdf">heat Earth's surface to boiling point</a> in just over 400 years, whatever the source, fusion included. By my own simple sum, waste heat alone would add about 1°C in roughly 150 to 200.</p>
 <p>Solar mostly escapes this, since that sunlight was going to warm the Earth anyway. But then you're limited to the sunlight that lands here. Nobody should plan around this. It just shows that "limitless" isn't a real amount.</p>
 <details><summary>The heat arithmetic</summary>
-<p>Humanity uses about 18 trillion watts, or 0.035 watts for each square meter of Earth. Warming a bare planet by 1°C takes about 3.8 more watts per square meter, roughly 107 times as much. At 2.3% growth a year, that takes about 205 years. At 1%, about 470. I ignore clouds, ice and greenhouse feedbacks, which would probably bring it sooner. Today greenhouse gases matter far more than waste heat.</p></details>
+<p>Humanity uses about 18 trillion watts, or 0.035 watts for each square meter of Earth. Warming a bare planet by 1°C takes about 3.8 more watts per square meter, roughly 107 times as much. At 2.3% growth a year, that takes about 205 years. At 1%, about 470. I ignore clouds, ice and greenhouse feedbacks, which would probably bring it sooner. Using the climate-model average from <a href="shade.html">our essay on dimming the sun</a>, it's about 150. Today greenhouse gases matter far more than waste heat.</p></details>
 </div></section>
 
 <section id="against" class="pale"><div class="in"><h2>The best case against me</h2>

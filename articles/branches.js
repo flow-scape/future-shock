@@ -19,7 +19,7 @@ const calc=()=>{const c=+$('cr').value,s=+$('hs').value;
  const top=Math.max(...B),end=B[N],f=n=>n<.05?'almost 0':n.toFixed(1);
  $('out').textContent=top-end>.05?`The gap peaks at ${f(top)} cm and is ${f(end)} cm after 200 years.`:`The gap is ${f(end)} cm after 200 years.`;
  const k=PARENTS*c/200;
- $('sp').textContent=c?`Newcomers per generation: ${k.toLocaleString('en-US')}. About 1 is enough to hold a species together.`:'Newcomers per generation: none. The groups could now drift apart, but 200 years is far too short to make two species.';
+ $('sp').textContent=c?`Newcomers per generation: ${k.toLocaleString('en-US')}. About 1 is enough to stop groups drifting apart by luck alone.`:'Newcomers per generation: none. The groups could now drift apart, but 200 years is far too short to make two species.';
  draw()};
 ['cr','hs'].forEach(i=>$(i).addEventListener('input',calc));calc();
 new ResizeObserver(draw).observe($('ch'));

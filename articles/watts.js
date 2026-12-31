@@ -11,9 +11,9 @@ $('pr').addEventListener('input',zero);zero();
 const YEARLY=.08/(1-1.08**-20)+.03; // repay over 20 years at 8%, plus 3% a year upkeep
 const KWH=33.3/.63,FULL=8000;       // electricity per kilogram; hours a year on paid power
 const cost=(machine,hours,price)=>machine*YEARLY*KWH/hours+price*KWH/1000;
-const idle=()=>{const h=+$('hr').value,m=+$('ma').value,p=+$('po').value,f=cost(m,h,0),d=cost(m,FULL,p),mx=Math.max(f,d);
+const idle=()=>{const h=+$('hr').value,m=+$('ma').value,p=+$('po').value,f=cost(m,h,0),d=cost(m,FULL,p),x=cost(m,FULL,p*(1-h/FULL)),mx=Math.max(f,d);
  $('hro').textContent=h.toLocaleString('en-US')+' of 8,760';$('mao').textContent='$'+m.toLocaleString('en-US')+' per kilowatt';$('poo').textContent='$'+p+' per megawatt-hour';
- $('fv').textContent='$'+f.toFixed(2);$('dv').textContent='$'+d.toFixed(2);$('fb').style.width=100*f/mx+'%';$('db').style.width=100*d/mx+'%';
- const q=f/d;$('iout').textContent=q>1.95?`Free power makes hydrogen that costs ${q.toFixed(1)} times as much.`:q>1.03?`Free power makes hydrogen that costs ${Math.round(100*(q-1))}% more.`:q<.97?`Free power wins: its hydrogen costs ${Math.round(100*(1-q))}% less.`:'A tie.'};
+ $('fv').textContent='$'+f.toFixed(2);$('dv').textContent='$'+d.toFixed(2);$('fb').style.width=100*f/mx+'%';$('db').style.width=100*d/mx+'%';$('xv').textContent='$'+x.toFixed(2);$('xb').style.width=100*x/mx+'%';
+ const q=f/d;$('iout').textContent=q>1.95?`Running only on free power costs ${q.toFixed(1)} times as much as paying for it all.`:q>1.03?`Running only on free power costs ${Math.round(100*(q-1))}% more than paying for it all.`:q<.97?`Running only on free power costs ${Math.round(100*(1-q))}% less than paying for it all.`:'Free-only and paid-only tie.'};
 ['hr','ma','po'].forEach(i=>$(i).addEventListener('input',idle));idle();
 }
