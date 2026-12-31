@@ -1,5 +1,17 @@
 [
  {
+  "id": "backlash",
+  "version": 1,
+  "date": "2026-12-31",
+  "title": "The past looks best from opposition",
+  "teaser": "When the world changes too fast, do people vote to turn back the clock?",
+  "path": "articles/backlash.html",
+  "files": [
+   "articles/backlash.html",
+   "articles/backlash.js"
+  ]
+ },
+ {
   "id": "moat",
   "version": 1,
   "date": "2026-12-31",
