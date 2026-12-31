@@ -1,5 +1,41 @@
 [
  {
+  "id": "shade",
+  "version": 1,
+  "date": "2026-12-31",
+  "title": "The dial that gets harder to turn back",
+  "teaser": "If one country can dim the sun, who gets to say stop?",
+  "path": "articles/shade.html",
+  "files": [
+   "articles/shade.html",
+   "articles/shade.js"
+  ]
+ },
+ {
+  "id": "branches",
+  "version": 1,
+  "date": "2026-12-31",
+  "title": "One species is the easy part",
+  "teaser": "Could the rich become a different kind of human?",
+  "path": "articles/branches.html",
+  "files": [
+   "articles/branches.html",
+   "articles/branches.js"
+  ]
+ },
+ {
+  "id": "watts",
+  "version": 1,
+  "date": "2026-12-31",
+  "title": "Free power, idle machines",
+  "teaser": "If energy cost nothing, what would actually get cheap?",
+  "path": "articles/watts.html",
+  "files": [
+   "articles/watts.html",
+   "articles/watts.js"
+  ]
+ },
+ {
   "id": "friends",
   "version": 1,
   "date": "2026-12-31",

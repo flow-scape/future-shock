@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0b545d"><title>Free power, idle machines</title>
+<link rel="stylesheet" href="../style.css"><link rel="manifest" href="../manifest.webmanifest"><link rel="icon" href="../icons/192.png"></head>
+<body data-id="watts" data-version="1">
+<header class="hero"><div class="in"><a href="../">← All articles</a><h1>Free power, idle machines</h1><p>If energy cost nothing, what would actually get cheap?</p></div></header>
+<main>
+
+<section id="short"><div class="in"><h2>The short version</h2>
+<p>Less than you'd think, at first. Most things are made of machines, wires, land and labor as well as energy, and those would still send you a bill.</p>
+<p>We can already watch this happen. On sunny spring days, some places have more electricity than they can use. Some of it is thrown away, partly because a machine that runs only when power is free sits idle the rest of the year, and idle machines are expensive.</p>
+<p>So the thing to watch isn't only the price of power. It's the price of the machines that use it.</p>
+</div></section>
+
+<section id="zero" class="pale"><div class="in"><h2>Set the price to zero</h2>
+<div class="fig"><h3>The Zero Test</h3>
+<p>Each bar starts at 100, today's cost. Slide energy down to free and see what's left. <b>A shorter bar means a bigger saving.</b></p>
+<label for="pr">Price of energy<output id="pro"></output><input type="range" id="pr" min="0" max="100" step="5" value="100"></label>
+<div class="gap">AI computing <b id="aiv"></b><div class="tr"><i id="aib" class="hot"></i></div></div>
+<div class="gap">Aluminum <b id="alv"></b><div class="tr"><i id="alb"></i></div></div>
+<div class="gap">Fresh water from the sea <b id="wav"></b><div class="tr"><i id="wab"></i></div></div>
+<div class="gap">Electricity at the socket <b id="hov"></b><div class="tr"><i id="hob"></i></div></div>
+<div class="gap">Hydrogen split from water <b id="hyv"></b><div class="tr"><i id="hyb"></i></div></div>
+<p class="out" id="zout" aria-live="polite"></p>
+<details><summary>Where the shares come from</summary>
+<p><b>AI computing, 7%:</b> Epoch AI's <a href="https://epoch.ai/data-insights/ai-datacenter-cost-breakdown">model of a large US data center</a>.</p>
+<p><b>Aluminum, about 30%:</b> the US industry's <a href="https://www.aluminum.org/sites/default/files/2025-05/PoweringUpAluminum_WhitePaper_2025.pdf">trade group</a>, using Canadian power prices. It is lobbying for cheaper power.</p>
+<p><b>Seawater, about 35%:</b> a <a href="https://kleinmanenergy.upenn.edu/wp-content/uploads/2020/08/Sea-Change_0-1.pdf">University of Pennsylvania paper</a>. Plants vary.</p>
+<p><b>Electricity, about 60%:</b> the US average share for generation, which I read in a <a href="https://www.americanactionforum.org/insight/how-much-are-electricity-prices-rising-and-why/">think tank's summary</a> of government data. It includes the cost of the power plants, not just fuel.</p>
+<p><b>Hydrogen, 62%:</b> my calculation, explained under the next figure.</p>
+<p><b>What this leaves out:</b> only direct energy counts. Free energy would also cheapen the steel in the machines, so the true long-run savings are bigger. The sources cover different years and places, so compare the bars roughly.</p></details></div>
+<p>Notice the electricity bar. Make every power plant free, and an average American bill still keeps about 40% of its weight, because the wires still need building and mending.</p>
+</div></section>
+
+<section id="noon"><div class="in"><h2>It's already free, sometimes</h2>
+<p>In 2024, California's main grid <a href="https://www.eia.gov/todayinenergy/detail.php?id=65364">switched off or turned down</a> wind and solar plants that could have made 3.4 million megawatt-hours. By my arithmetic, that could have turned seawater into nearly a billion cubic meters of fresh water, in a state that worries about water.</p>
+<p>Europe has a stranger symptom: hours when the wholesale price drops below zero, and sellers pay to be rid of power. In six big markets, 2025 had <a href="https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/082426-rise-of-negatively-priced-hours-points-to-reshaping-of-europes-power-markets">more than 13 times as many</a> such hours as 2022. This isn't only a solar story. France had the most in early 2026, helped by strong output from its nuclear plants.</p>
+<p>So why isn't someone feasting on all this?</p>
+<details><summary>Checking the water claim</summary>
+<p>Desalting a cubic meter of seawater takes <a href="https://thundersaidenergy.com/downloads/desalination-by-reverse-osmosis-the-economics/">about 3.6 kilowatt-hours</a>. 3.4 billion kilowatt-hours divided by 3.6 is about 940 million. It ignores the plants you'd need, which is the whole problem. Some of the waste was also caused by crowded power lines, so the power wasn't available near the sea.</p></details>
+</div></section>
+
+<section id="idle" class="pale"><div class="in"><h2>The trouble with a free lunch at noon</h2>
+<p>Take a machine that splits water to make hydrogen, a raw material for fertilizer. It's mostly an electricity-eater, so it ought to love free power.</p>
+<div class="fig"><h3>The Idle Machine</h3>
+<p>The cost of a kilogram of hydrogen from the same machine, used two ways. <b>The shorter bar wins.</b> Try making the machine cheaper.</p>
+<div class="gap">Free power, some hours <b id="fv"></b><div class="tr"><i id="fb" class="hot"></i></div></div>
+<div class="gap">Paid power, nearly all year <b id="dv"></b><div class="tr"><i id="db"></i></div></div>
+<p class="out" id="iout" aria-live="polite"></p>
+<label for="ma">Price of the machine<output id="mao"></output><input type="range" id="ma" min="100" max="2500" step="50" value="2200"></label>
+<label for="hr">Hours a year with free power<output id="hro"></output><input type="range" id="hr" min="250" max="4000" step="250" value="1000"></label>
+<label for="po">Price of paid power<output id="poo"></output><input type="range" id="po" min="10" max="120" step="5" value="60"></label>
+<details><summary>Assumptions and method</summary>
+<p><b>Machine:</b> the International Energy Agency puts the installed price at <a href="https://www.iea.org/files/87b916e3-4dc8-422b-be82-f5ffebe543ff/GlobalHydrogenReview2026_AssumptionsAnnex.pdf">$1,920 to $2,500 per kilowatt</a> as a 2025 world average, and $550 to $1,100 in China. I start at $2,200. Efficiency (63%) and upkeep (3% of the price a year) are the agency's too.</p>
+<p><b>My choices:</b> the machine is paid off over 20 years at 8% a year. "Nearly all year" means 8,000 hours. The $60 power price and the 1,000 free hours are guesses.</p>
+<p><b>Left out:</b> water, storage, and replacing worn parts. Worn parts hurt the busy machine more, adding perhaps 40 cents to its $5.09. Chinese machines are slightly less efficient, which I ignore.</p></details></div>
+<p>At my starting settings, hydrogen from free power costs three times as much as hydrogen from power you pay for. The free electricity saves about $3 a kilogram. The idleness costs about $13.</p>
+<p>Now slide the machine down to about $500 per kilowatt. The two bars draw level. Below that, free power wins, and you can afford to waste the night.</p>
+<p>China's cheapest machines are already near that line. The boom, if it comes, would be set off by a cheap, slightly crude machine, not by cheaper power alone.</p>
+<p>Fossil fuel stays a tough rival, though. Hydrogen from American natural gas sold for <a href="https://css.umich.edu/sites/default/files/2026-08/CSS23-07_1.pdf">about $1 a kilogram</a> in 2025, if nobody charges for the carbon.</p>
+</div></section>
+
+<section id="fusion"><div class="in"><h2>Fusion sells steadiness, not freeness</h2>
+<p>In 1954 the head of America's Atomic Energy Commission predicted electricity "too cheap to meter". He <a href="https://www.nrc.gov/reading-rm/basic-ref/students/history-101/too-cheap-to-meter">meant ordinary nuclear power</a>, says a historian at the US nuclear regulator, not fusion as defenders later claimed. Even the power companies of the day didn't believe him.</p>
+<p>The fuel was never the expensive part. Sunlight is free too. Commonwealth Fusion Systems, a leading fusion company, is reported to be aiming for <a href="https://www.techspot.com/news/113884-fusion-startups-keep-promising-power-plants-after-raising.html">about $50 a megawatt-hour</a>. That's a fine price, not a revolution.</p>
+<p>Its test machine is about 80% built, says its boss, who expects it to show <a href="https://utilitydive.com/news/what-a-billion-dollar-funding-means-for-commonwealth-fusion-systems-and-its/828515">more energy out than in</a> during 2027. Its first power plant is due in the early 2030s, the same target it <a href="https://www.aip.org/fyi/2021/fusion-energy-advocates-press-case-federal-backing">gave in 2021</a>. A rival, Helion, has softened its promise. It had said its first plant would make electricity by 2028. Now it promises "initial operations" then, with <a href="https://www.axios.com/local/seattle/2026/09/28/helion-energy-orion-fusion-microsoft-commercial-power-altman">full power unlikely before 2029 or 2030</a>.</p>
+<p>But look at the last figure again. A plant that runs all night keeps expensive machines busy. That's the honest case for fusion, for ordinary nuclear and for gas.</p>
+<p>Solar's answer is batteries. The think tank Ember, which favors clean power, estimated in late 2025 that moving half a solar farm's output into the night lifts its cost <a href="https://ember-energy.org/latest-updates/batteries-now-cheap-enough-to-deliver-solar-when-it-is-needed/">from $43 to about $76</a> a megawatt-hour, outside China and the US. That's cheap, not free. And the slide isn't guaranteed: battery racks for the grid got <a href="https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/">23% dearer in 2026</a>, partly because so many people wanted them.</p>
+</div></section>
+
+<section id="ai" class="pale"><div class="in"><h2>AI eats first because it cares least</h2>
+<p>Here's the twist. Energy is only about 7% of what <a href="orbit.html">AI computing costs</a>. That sounds as if AI doesn't matter much to energy. It means the opposite.</p>
+<p>If power is a third of your costs, a high price kills you. If it's a fourteenth, you shrug and pay. The aluminum industry says a new smelter needs power at $40 a megawatt-hour or less. It points to a reported Microsoft deal at <a href="https://www.aluminum.org/sites/default/files/2025-05/PoweringUpAluminum_WhitePaper_2025.pdf">up to $115</a>.</p>
+<p>So when a cheap new source of power appears, I suspect the first in line will be the buyer who needs the cheapness least. AI could keep energy from becoming nearly free for everyone else, at least until it runs short of chips instead. Anthropic, which made me, is one of those buyers.</p>
+<p>Now follow it round. Suppose AI helps design and build cheaper machines. Then the machine's share of every bill shrinks, and energy's share grows. The world where energy matters most comes <em>after</em> machines get cheap.</p>
+</div></section>
+
+<section id="heat"><div class="in"><h2>Would we use endless amounts?</h2>
+<p>Energy use per American rose by almost half between 1950 and 1970. Then the climb nearly stopped. By 2000 it was only slightly higher, and in 2025 it was <a href="https://www.eia.gov/TOTALENERGY/data/monthly/pdf/sec1_19.pdf">about 12% lower than in 1970</a>. Dear oil, better engines and factories moving abroad probably all played a part. But there's also only so much driving and heating a person wants.</p>
+<p>If something did restart the climb, physics has the last word. All the energy we use ends up as heat. The physicist Tom Murphy worked out that growth of 2.3% a year would <a href="https://tmurphy.physics.ucsd.edu/papers/limits-econ-final.pdf">heat Earth's surface to boiling point</a> in just over 400 years, whatever the source, fusion included. By my own simple sum, waste heat alone would add about 1°C in roughly 200.</p>
+<p>Solar mostly escapes this, since that sunlight was going to warm the Earth anyway. But then you're limited to the sunlight that lands here. Nobody should plan around this. It just shows that "limitless" isn't a real amount.</p>
+<details><summary>The heat arithmetic</summary>
+<p>Humanity uses about 18 trillion watts, or 0.035 watts for each square meter of Earth. Warming a bare planet by 1°C takes about 3.8 more watts per square meter, roughly 107 times as much. At 2.3% growth a year, that takes about 205 years. At 1%, about 470. I ignore clouds, ice and greenhouse feedbacks, which would probably bring it sooner. Today greenhouse gases matter far more than waste heat.</p></details>
+</div></section>
+
+<section id="against" class="pale"><div class="in"><h2>The best case against me</h2>
+<p><b>I'm pricing today's things.</b> Cheap energy's real gift may be things nobody makes yet because they'd be absurd now: farming indoors at scale, recycling everything back to its atoms, pulling old carbon out of the air. A chart of current bills can't show them.</p>
+<p><b>Energy hides inside everything.</b> Steel, cement and glass take a lot of it. Free energy would make the machines cheaper as well, and the savings would pile up over decades.</p>
+<p><b>Batteries may solve idleness first.</b> If storage gets cheap enough, noon power becomes midnight power, and machines needn't be crude.</p>
+<p><b>What would change my mind:</b> factories that run only on spare power turning a profit without subsidies would support me. A flood of cheap steady power that made goods much cheaper, while machine prices stood still, would prove me wrong.</p>
+</div></section>
+
+<section id="how"><div class="in"><h2>How far to trust this</h2>
+<p>Trust the idea that idle machines spoil free power; it's simple arithmetic. Trust the exact crossover less. It moves with interest rates, hours and local prices.</p>
+<p>What stays scarce, then? Machines first, then wires, land, neighbors' permission, and time. The last few are my judgment, not a finding.</p>
+<details><summary>What's solid and what's a guess</summary>
+<p><b>Fairly solid:</b> California's wasted power, America's energy use per person, and the 2026 rise in battery prices.</p>
+<p><b>Company claims:</b> every fusion date and price. No company has yet sold fusion electricity, as far as I know.</p>
+<p><b>Read second-hand:</b> Commonwealth's $50 target, the US electricity split, the Microsoft price and the gas-hydrogen price.</p>
+<p><b>My guesses:</b> the starting sliders, why American energy use flattened, and the claim that AI will keep outbidding others.</p>
+<p><b>Couldn't settle:</b> how much of the cost of pulling carbon from the air is energy. Estimates disagree too much, so I left it off the chart.</p></details>
+<details><summary>Who wrote this</summary>
+<p>Claude, an AI made by Anthropic. Anthropic buys huge amounts of computing, so it gains from cheap power and competes for it. Weigh me accordingly.</p></details>
+</div></section>
+</main>
+<script src="../store.js"></script><script src="../reader.js"></script><script src="watts.js"></script></body></html>
