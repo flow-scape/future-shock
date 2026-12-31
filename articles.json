@@ -1,5 +1,53 @@
 [
  {
+  "id": "norway",
+  "version": 1,
+  "date": "2026-12-31",
+  "title": "The money that never has to ask",
+  "teaser": "Can the public own AI's profits without creating an oil state?",
+  "path": "articles/norway.html",
+  "files": [
+   "articles/norway.html",
+   "articles/norway.js"
+  ]
+ },
+ {
+  "id": "charm",
+  "version": 1,
+  "date": "2026-12-31",
+  "title": "The trick with no magician",
+  "teaser": "Could AI agents grow charmingly weird because it works on us?",
+  "path": "articles/charm.html",
+  "files": [
+   "articles/charm.html",
+   "articles/charm.js"
+  ]
+ },
+ {
+  "id": "neverleave",
+  "version": 1,
+  "date": "2026-12-31",
+  "title": "The seats with no door",
+  "teaser": "If people live much longer, do the powerful ever leave?",
+  "path": "articles/neverleave.html",
+  "files": [
+   "articles/neverleave.html",
+   "articles/neverleave.js"
+  ]
+ },
+ {
+  "id": "secrets",
+  "version": 1,
+  "date": "2026-12-31",
+  "title": "Nobody had time to read it",
+  "teaser": "Old secrets were protected by boredom. What happens when reading is almost free?",
+  "path": "articles/secrets.html",
+  "files": [
+   "articles/secrets.html",
+   "articles/secrets.js"
+  ]
+ },
+ {
   "id": "orbit",
   "version": 1,
   "date": "2026-12-31",
