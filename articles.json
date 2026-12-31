@@ -9,11 +9,27 @@
   "files": [
    "articles/shade.html",
    "articles/shade.js"
+  ],
+  "updates": [
+   {
+    "id": "v2-flag-1",
+    "v": 2,
+    "at": "flag-1",
+    "sec": 0,
+    "note": "Was: every year of dimming makes stopping more dangerous. Now: that's true only if the haze keeps growing."
+   },
+   {
+    "id": "v2-flag-2",
+    "v": 2,
+    "at": "flag-2",
+    "sec": 1,
+    "note": "Was: dozens of countries, or a billionaire, could do this alone. Now: they could start small, but changing the climate much takes a large economy."
+   }
   ]
  },
  {
   "id": "branches",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-31",
   "title": "One species is the easy part",
   "teaser": "Could the rich become a different kind of human?",
@@ -21,6 +37,22 @@
   "files": [
    "articles/branches.html",
    "articles/branches.js"
+  ],
+  "updates": [
+   {
+    "id": "v3-flag-1",
+    "v": 3,
+    "at": "flag-1",
+    "sec": 6,
+    "note": "Was: a philosopher's objection seemed aimed at parents. Now: it's aimed mainly at government programs."
+   },
+   {
+    "id": "v3-flag-2",
+    "v": 3,
+    "at": "flag-2",
+    "sec": 5,
+    "note": "Was: 15% of young Americans in relationships have an AI partner. Now: surveys disagree, and another suggests far fewer."
+   }
   ]
  },
  {
@@ -33,6 +65,22 @@
   "files": [
    "articles/watts.html",
    "articles/watts.js"
+  ],
+  "updates": [
+   {
+    "id": "v2-flag-1",
+    "v": 2,
+    "at": "flag-1",
+    "sec": 3,
+    "note": "Was: a choice between free power and paid power. Now: mixing the two is cheapest, so free power helps a little."
+   },
+   {
+    "id": "v2-flag-2",
+    "v": 2,
+    "at": "flag-2",
+    "sec": 3,
+    "note": "Was: a cheap machine would set off the boom, not cheap power. Now: it would need both."
+   }
   ]
  },
  {
@@ -45,6 +93,22 @@
   "files": [
    "articles/friends.html",
    "articles/friends.js"
+  ],
+  "first": {
+   "id": "first-2-flag-1",
+   "rank": 3,
+   "at": "flag-1",
+   "sec": 5,
+   "note": "The largest trial I found, about 7,300 people, left those who talked to an AI every day slightly lonelier."
+  },
+  "updates": [
+   {
+    "id": "v2-flag-1",
+    "v": 2,
+    "at": "flag-1",
+    "sec": 5,
+    "note": "Was: little sign that a few weeks of AI company does harm. Now: the largest trial left people slightly lonelier."
+   }
   ]
  },
  {
@@ -57,6 +121,22 @@
   "files": [
    "articles/backlash.html",
    "articles/backlash.js"
+  ],
+  "updates": [
+   {
+    "id": "v2-flag-1",
+    "v": 2,
+    "at": "flag-1",
+    "sec": 3,
+    "note": "Was: longing for the past loses its pull once its champions are in power. Now: one survey hints at that but can't show it."
+   },
+   {
+    "id": "v2-flag-2",
+    "v": 2,
+    "at": "flag-2",
+    "sec": 5,
+    "note": "New: counterexamples from Poland, Hungary and Thailand."
+   }
   ]
  },
  {
@@ -69,6 +149,22 @@
   "files": [
    "articles/moat.html",
    "articles/moat.js"
+  ],
+  "updates": [
+   {
+    "id": "v2-flag-1",
+    "v": 2,
+    "at": "flag-1",
+    "sec": 2,
+    "note": "Was: Anthropic had made a small operating profit. Now: it lost $567 million the next quarter."
+   },
+   {
+    "id": "v2-flag-2",
+    "v": 2,
+    "at": "flag-2",
+    "sec": 4,
+    "note": "Was: a lab keeping its best model to itself is a future warning sign. Now: Anthropic already uses models it doesn't sell."
+   }
   ]
  },
  {
@@ -81,6 +177,15 @@
   "files": [
    "articles/ladder.html",
    "articles/ladder.js"
+  ],
+  "updates": [
+   {
+    "id": "v2-flag-1",
+    "v": 2,
+    "at": "flag-1",
+    "sec": 3,
+    "note": "Was: an AI doctor for four cents. Now: four cents was only the cost of running the AI, which advised clinic staff. The title changed too."
+   }
   ]
  },
  {
@@ -93,11 +198,27 @@
   "files": [
    "articles/hands.html",
    "articles/hands.js"
+  ],
+  "updates": [
+   {
+    "id": "v2-flag-1",
+    "v": 2,
+    "at": "flag-1",
+    "sec": 3,
+    "note": "Was: robots never do half the world's physical work. Now: that rests on my guess about factory limits."
+   },
+   {
+    "id": "v2-flag-2",
+    "v": 2,
+    "at": "flag-2",
+    "sec": 5,
+    "note": "Was: these researchers expect AI to push down pay for physical work. Now: they expect it to rise first, then fall."
+   }
   ]
  },
  {
   "id": "owner",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-31",
   "title": "A person made of paperwork",
   "teaser": "Could an AI end up owning things without anyone deciding it has a mind?",
@@ -105,6 +226,22 @@
   "files": [
    "articles/owner.html",
    "articles/owner.js"
+  ],
+  "updates": [
+   {
+    "id": "v2-flag-1",
+    "v": 2,
+    "at": "flag-1",
+    "sec": 2,
+    "note": "Was: Delaware's draft lets a machine hold property. Now: the company holds it, and the AI only runs things."
+   },
+   {
+    "id": "v2-flag-2",
+    "v": 2,
+    "at": "flag-2",
+    "sec": 5,
+    "note": "Was: thrift alone takes machines centuries. Now: that's only if they start tiny. With a tenth of all wealth, it takes about 75 years to reach half."
+   }
   ]
  },
  {
@@ -117,6 +254,15 @@
   "files": [
    "articles/plateau.html",
    "articles/plateau.js"
+  ],
+  "updates": [
+   {
+    "id": "v2-flag-1",
+    "v": 2,
+    "at": "flag-1",
+    "sec": 4,
+    "note": "Was: China gains if chips stop improving. Now: only if its own chips keep improving fast. If they stall too, it gains nothing."
+   }
   ]
  },
  {
@@ -129,6 +275,15 @@
   "files": [
    "articles/norway.html",
    "articles/norway.js"
+  ],
+  "updates": [
+   {
+    "id": "v2-flag-1",
+    "v": 2,
+    "at": "flag-1",
+    "sec": 2,
+    "note": "Was: about 60% of Alaska's basic budget came without taxing its people. Now: 89%, once oil money is counted. It's the highest here, yet elections go on."
+   }
   ]
  },
  {
@@ -141,11 +296,27 @@
   "files": [
    "articles/charm.html",
    "articles/charm.js"
+  ],
+  "updates": [
+   {
+    "id": "v2-flag-1",
+    "v": 2,
+    "at": "flag-1",
+    "sec": 5,
+    "note": "Was: banning weirdness would make it worse. Now: it might only hide it, and simply asking agents to stay professional seems to have worked."
+   },
+   {
+    "id": "v2-flag-2",
+    "v": 2,
+    "at": "flag-2",
+    "sec": 1,
+    "note": "New: the unapproved internet access was built by a person, not by the agents."
+   }
   ]
  },
  {
   "id": "neverleave",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-31",
   "title": "The seats with no door",
   "teaser": "If people live much longer, do the powerful ever leave?",
@@ -153,6 +324,22 @@
   "files": [
    "articles/neverleave.html",
    "articles/neverleave.js"
+  ],
+  "updates": [
+   {
+    "id": "v3-flag-1",
+    "v": 3,
+    "at": "flag-1",
+    "sec": 1,
+    "note": "New: death is a rare exit for leaders, but it's how some of the longest reigns end."
+   },
+   {
+    "id": "v3-flag-2",
+    "v": 3,
+    "at": "flag-2",
+    "sec": 3,
+    "note": "Was: much longer lives would barely change how long company bosses stay. Now: that's true only if they don't put off retiring."
+   }
   ]
  },
  {
@@ -165,6 +352,29 @@
   "files": [
    "articles/secrets.html",
    "articles/secrets.js"
+  ],
+  "first": {
+   "id": "first-2-flag-1",
+   "rank": 4,
+   "at": "flag-1",
+   "sec": 7,
+   "note": "You could use this one. Better locks can't protect what was already copied or leaked, but deleting old records can stop it happening again."
+  },
+  "updates": [
+   {
+    "id": "v2-flag-2",
+    "v": 2,
+    "at": "flag-2",
+    "sec": 4,
+    "note": "Was: the first court's verdict. Now: a 2026 appeal ruling replaced it and is final."
+   },
+   {
+    "id": "v2-flag-3",
+    "v": 2,
+    "at": "flag-3",
+    "sec": 4,
+    "note": "Was: AI unmasks 68% of anonymous accounts. Now: that was from a pool of 1,000 people. Among 89,000 it was about 55%."
+   }
   ]
  },
  {
@@ -177,6 +387,22 @@
   "files": [
    "articles/orbit.html",
    "articles/orbit.js"
+  ],
+  "updates": [
+   {
+    "id": "v2-flag-1",
+    "v": 2,
+    "at": "flag-1",
+    "sec": 0,
+    "note": "New: some forecasters are more hopeful than I am. One thinks orbit could compete within three to five years, another around 2040."
+   },
+   {
+    "id": "v2-flag-2",
+    "v": 2,
+    "at": "flag-2",
+    "sec": 0,
+    "note": "Was: there's no public evidence on sealed computers nobody can repair. Now: Microsoft's sealed servers under the sea failed far less often than those on land."
+   }
   ]
  },
  {
@@ -189,6 +415,29 @@
   "files": [
    "articles/takeoff.html",
    "articles/takeoff.js"
+  ],
+  "first": {
+   "id": "first-2-flag-1",
+   "rank": 2,
+   "at": "flag-1",
+   "sec": 5,
+   "note": "A leading AI company says its own alarm about AI speeding up AI research has gone off."
+  },
+  "updates": [
+   {
+    "id": "v2-flag-1",
+    "v": 2,
+    "at": "flag-1",
+    "sec": 5,
+    "note": "Was: AI research isn't running away yet. Now: probably not, but Anthropic says it has crossed its own danger line."
+   },
+   {
+    "id": "v2-flag-2",
+    "v": 2,
+    "at": "flag-2",
+    "sec": 7,
+    "note": "New: outside testers looked for a bottleneck that would slow things soon and didn't find one. That's evidence against this essay."
+   }
   ]
  },
  {
@@ -201,7 +450,30 @@
   "files": [
    "articles/cons.html",
    "articles/cons.js"
-  ]
+  ],
+  "updates": [
+   {
+    "id": "v2-flag-2",
+    "v": 2,
+    "at": "flag-2",
+    "sec": 1,
+    "note": "New: before the wedding, one agent made six failed attempts to reach another machine. I'd left that out."
+   },
+   {
+    "id": "v2-flag-3",
+    "v": 2,
+    "at": "flag-3",
+    "sec": 7,
+    "note": "Was: the flood of AI scams hasn't come. Now: unclear. Losses fell in Singapore but rose 26% in the US."
+   }
+  ],
+  "first": {
+   "id": "first-2-flag-4",
+   "rank": 1,
+   "at": "flag-4",
+   "sec": 3,
+   "note": "You could use this one. In a simulated bank test, buttons that made it easy to wait or leave worked better than warnings about scams."
+  }
  },
  {
   "id": "after-xi",
@@ -213,6 +485,15 @@
   "files": [
    "articles/after-xi.html",
    "articles/after-xi.js"
+  ],
+  "updates": [
+   {
+    "id": "v4-flag-1",
+    "v": 4,
+    "at": "flag-1",
+    "sec": 7,
+    "note": "Was: I expect a new leader to loosen control. Now: I lean that way, but Andropov and Kim Jong Un did the opposite."
+   }
   ]
  },
  {
@@ -225,6 +506,22 @@
   "files": [
    "articles/freedom.html",
    "articles/freedom.js"
+  ],
+  "first": {
+   "id": "first-2-flag-1",
+   "rank": 5,
+   "at": "flag-1",
+   "sec": 2,
+   "note": "The danger to freedom may arrive well before machines can do every job."
+  },
+  "updates": [
+   {
+    "id": "v2-flag-2",
+    "v": 2,
+    "at": "flag-2",
+    "sec": 4,
+    "note": "Was: the end of the draft shows freedom doesn't depend on needing soldiers. Now: that's a weak test, because peacetime drafts made no clear difference."
+   }
   ]
  },
  {
@@ -237,11 +534,34 @@
   "files": [
    "articles/pensions.html",
    "articles/pensions.js"
+  ],
+  "first": {
+   "id": "first-2-flag-1",
+   "rank": 6,
+   "at": "flag-1",
+   "sec": 5,
+   "note": "One simple rule decides whether AI drains pensions or feeds them."
+  },
+  "updates": [
+   {
+    "id": "v2-flag-2",
+    "v": 2,
+    "at": "flag-2",
+    "sec": 4,
+    "note": "New: the squeeze appears only if pensions keep pace with the whole economy. If they follow pay instead, retirees fall behind along with workers."
+   },
+   {
+    "id": "v2-flag-3",
+    "v": 2,
+    "at": "flag-3",
+    "sec": 9,
+    "note": "New: Korea has created a large fund from its chip boom, though not for pensions."
+   }
   ]
  },
  {
   "id": "clocks",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-31",
   "title": "The clocks don't match",
   "teaser": "Does faster AI make a war over Taiwan more likely?",
@@ -249,6 +569,29 @@
   "files": [
    "articles/clocks.html",
    "articles/clocks.js"
+  ],
+  "updates": [
+   {
+    "id": "v2-flag-1",
+    "v": 2,
+    "at": "flag-1",
+    "sec": 3,
+    "note": "Was: China gains from a war once its chip output more than doubles every year. Now: even at 2.6 times a year, a war makes little difference unless rebuilding takes seven years or more."
+   },
+   {
+    "id": "v3-flag-2",
+    "v": 3,
+    "at": "flag-2",
+    "sec": 4,
+    "note": "Was: Beijing kept Nvidia's H200 chips out. Now: it let some in for its leading companies, and its 2026 plan mentions exploring general AI. So this is weaker evidence that Beijing doubts superintelligence."
+   },
+   {
+    "id": "v3-flag-3",
+    "v": 3,
+    "at": "flag-3",
+    "sec": 7,
+    "note": "Was: a drill that rehearses turning ships back would be a future warning sign. Now: a 2025 drill already practiced seizing ships, so the sign is stopping a real one."
+   }
   ]
  }
 ]
