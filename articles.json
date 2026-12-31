@@ -1,4 +1,38 @@
 [
- {"id": "pensions", "version": 1, "date": "2026-12-31", "title": "Robots don't pay into pensions", "teaser": "Can AI workers rescue countries that are running out of people?", "path": "articles/pensions.html", "files": ["articles/pensions.html", "articles/pensions.js"]},
- {"id": "clocks", "version": 1, "date": "2026-12-31", "title": "The clocks don't match", "teaser": "Does faster AI make a war over Taiwan more likely?", "path": "articles/clocks.html", "files": ["articles/clocks.html", "articles/clocks.js"]}
+ {
+  "id": "freedom",
+  "version": 1,
+  "date": "2026-12-31",
+  "title": "The people who can say no",
+  "teaser": "Rulers have always needed help from people who might refuse. What if they stop needing it?",
+  "path": "articles/freedom.html",
+  "files": [
+   "articles/freedom.html",
+   "articles/freedom.js"
+  ]
+ },
+ {
+  "id": "pensions",
+  "version": 1,
+  "date": "2026-12-31",
+  "title": "Robots don't pay into pensions",
+  "teaser": "Can AI workers rescue countries that are running out of people?",
+  "path": "articles/pensions.html",
+  "files": [
+   "articles/pensions.html",
+   "articles/pensions.js"
+  ]
+ },
+ {
+  "id": "clocks",
+  "version": 1,
+  "date": "2026-12-31",
+  "title": "The clocks don't match",
+  "teaser": "Does faster AI make a war over Taiwan more likely?",
+  "path": "articles/clocks.html",
+  "files": [
+   "articles/clocks.html",
+   "articles/clocks.js"
+  ]
+ }
 ]

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0b545d"><title>The people who can say no</title>
+<link rel="stylesheet" href="../style.css"><link rel="manifest" href="../manifest.webmanifest"><link rel="icon" href="../icons/192.png"></head>
+<body data-id="freedom" data-version="1">
+<header class="hero"><div class="in"><a href="../">← All articles</a><h1>The people who can say no</h1><p>Will AI help rulers at the expense of the ruled, and how would we know?</p></div></header>
+<main>
+
+<section id="short"><div class="in"><h2>The short version</h2>
+<p>AI already helps rulers <em>watch</em> people. So far it hasn't freed them from needing people. That second step is the one to fear.</p>
+<p>Every government runs on soldiers, police, clerks and taxpayers, and any of them can balk. History suggests that losing one of these checks is survivable. AI is unusual because it could weaken several at once.</p>
+<p>And a ruler doesn't have to replace everybody. He only has to replace the ones who might say no.</p>
+</div></section>
+
+<section id="leipzig" class="pale"><div class="in"><h2>The best-informed police state fell anyway</h2>
+<p>In the late 1980s East Germany's secret police, the Stasi, had about <a href="https://bstu.bund.de/en/faqs/">91,000 staff and 189,000 informers</a>. That's one full-time officer for <a href="https://en.wikipedia.org/wiki/Stasi">every 166 people</a>.</p>
+<p>On 9 October 1989, about 70,000 people marched through Leipzig, chanting against violence. Some 8,000 security forces waited. No order came from Berlin, and <a href="https://revolution89.de/en/revolution/we-are-the-people/9-october-in-leipzig">they withdrew</a>. A month later the Berlin Wall was open.</p>
+<p>The state didn't lack information. It lacked people prepared to act on it, starting at the top.</p>
+<p>It still happens. In August 2024 Bangladesh's army chief decided his troops wouldn't fire on civilians to enforce a curfew, <a href="https://www.voanews.com/a/exclusive-bangladesh-army-refused-to-suppress-protest-sealing-hasina-s-fate/7733166.html">Reuters reported</a>, citing two serving officers. The prime minister fled the next day.</p>
+</div></section>
+
+<section id="doubters"><div class="in"><h2>Only the doubters need replacing</h2>
+<p>Refusal can be contagious. An officer who'd never walk away alone may do it once a third of his unit has, so a force can look solid right up to the moment it dissolves.</p>
+<p>Here's a toy version to play with.</p>
+<div class="fig"><h3>The Doubters</h3>
+<p>One hundred officers are ordered to break up a protest. Without machines, the job takes 60 of them. Solid dots are loyal whatever happens. Rings are doubters who obeyed this time. Orange crosses walked away. <b>If you're the protesters, more crosses is better.</b></p>
+<svg id="dots" role="img" aria-label="One hundred officers, showing who is loyal, who obeyed with doubts and who refused"></svg>
+<div class="gap">Officers who stay <b id="sv"></b><div class="tr"><i id="sb"></i></div></div>
+<div class="gap">Officers the job needs <b id="nv"></b><div class="tr"><i id="nb" class="hot"></i></div></div>
+<label for="ma">Work done by machines<output id="mao"></output><input type="range" id="ma" min="0" max="90" step="5" value="0"></label>
+<label for="fi">Officers who refuse first<output id="fio"></output><input type="range" id="fi" min="0" max="40" value="20"></label>
+<label for="co">Officers loyal whatever happens<output id="coo"></output><input type="range" id="co" min="10" max="60" step="5" value="30"></label>
+<p class="out" id="dout" aria-live="polite"></p>
+<details><summary>Three things to try</summary>
+<p><b>Move the first refusers from 20 down to 15.</b> Five fewer people walk out, and nearly fifty more stay. That's contagion.</p>
+<p><b>Put them back to 20 and raise the machines.</b> Nothing changes until machines do half the work. Then the crackdown succeeds, and it goes on succeeding however many doubters leave.</p>
+<p><b>Set the machines back to zero and the loyal group to 40.</b> The same 20 walk out, but most of the rest hold. A bigger bodyguard and a better machine can do the same job.</p></details>
+<details><summary>Assumptions and method</summary>
+<p>This is an illustration, not a forecast. Every number in it is invented.</p>
+<p>Each doubter has a personal limit: the share of colleagues who must refuse before he does too. The limits cluster around 40%, and about two-thirds of them fall between 25% and 55%. The first refusers walk, others whose limit is passed follow, and so on until nobody else moves.</p>
+<p>Machines cut the number of officers needed in proportion. They never refuse, break or get hacked here, which is kind to the ruler.</p></details></div>
+<p>The line to watch isn't robots replacing the police. It's the moment when the number of people needed drops below the number who'd do anything they're told. That could come long before full automation.</p>
+</div></section>
+
+<section id="now" class="pale"><div class="in"><h2>Where AI is today: eyes, not hands</h2>
+<p>The best evidence comes from China, and covers 2013 to 2020. When unrest rose in an area, <a href="https://economics.mit.edu/sites/default/files/inline-files/qjad012.pdf">police there bought more facial-recognition AI</a>. Afterward, conditions that usually bring people onto the streets brought out fewer.</p>
+<p>An earlier draft of that paper has a detail that deserves more attention. A year after buying the AI, departments <a href="https://economics.mit.edu/sites/default/files/2022-09/aitocracy_20220701.pdf">were hiring fewer police</a>, and more of the recruits worked at desks. The text I could read doesn't say how big the change was.</p>
+<p>Elsewhere, watching and hitting have gone together. A 2020 study of autocracies found that more digital repression was followed by <a href="https://v-dem.net/media/publications/digital-repression17mar.pdf">more torture and killing, not less</a>. Jason Lian, a researcher at Harvard, calls this AI's <a href="https://www.journalofdemocracy.org/articles/authoritarian-ais-last-mile-problem/">last-mile problem</a>: it can see and predict, but someone still has to show up. He expects human enforcers to stay relevant.</p>
+</div></section>
+
+<section id="rehearsal"><div class="in"><h2>History gives two different answers</h2>
+<p>Does freedom rest on being needed? History has run two rough tests.</p>
+<p><b>Oil says yes.</b> A government living off oil doesn't have to coax taxes out of its people. A study using better revenue data found oil wealth <a href="https://ideas.repec.org/a/eee/wdevel/v109y2018icp295-312.html">works against democracy</a>, mainly by changing where the government's money comes from. This is disputed: one well-known study using data back to 1800 found no such curse. The political scientist Michael Ross <a href="https://escholarship.org/content/qt9cm6h1rk/qt9cm6h1rk.pdf">answers</a> that the effect appears only after the 1970s, once states had taken over their oil industries.</p>
+<p><b>Armies say no, or not by itself.</b> Being needed as soldiers does seem to have helped men win the vote. In countries that hadn't yet given it to all of them, the yearly chance of widening it was about <a href="https://lup.lub.lu.se/search/files/102647531/Ingesson_Lindberg_Lindvall_and_Teorell_martial_origins_of_democracy.pdf">12% with a draft in wartime</a>, against about 2% otherwise. Then precision weapons <a href="https://www.unamur.be/en/eco/eeco/pdf/technology.pdf">made mass armies less useful</a>, and drafts faded. If being needed as soldiers were everything, freedom should have faded too.</p>
+<div class="fig"><h3>The Dress Rehearsal</h3>
+<p>What happened as governments stopped needing so many soldiers. Longer orange bars mean fewer countries draft people. <b>Longer blue bars mean more countries are free.</b></p>
+<div class="gap">No draft, 1970 <b>20%</b><div class="tr"><i class="hot" data-w="20"></i></div></div>
+<div class="gap">No draft, 2009 <b>55%</b><div class="tr"><i class="hot" data-w="55"></i></div></div>
+<div class="gap">Rated free, 1972 <b>29%</b><div class="tr"><i data-w="29"></i></div></div>
+<div class="gap">Rated free, 2009 <b>46%</b><div class="tr"><i data-w="46"></i></div></div>
+<details><summary>Where this comes from, and its limits</summary>
+<p><b>Draft:</b> share of sampled countries without conscription, <a href="https://www.econlib.org/library/Columns/y2011/Hallconscription.html">from Econlib</a>. The 2009 figure is "nearly" 55%.</p>
+<p><b>Free:</b> <a href="https://www.freedomhouse.org/sites/default/files/Country%20Status%20%26%20Ratings%20Overview%2C%201973-2014.pdf">Freedom House's ratings</a>, 44 of 151 countries and then 89 of 194.</p>
+<p>The two lists cover different sets of countries, so compare directions, not sizes. The Cold War also ended in between. This shows that a fading draft didn't doom democracy. It doesn't show that it helped.</p></details></div>
+<p>My reading: freedom hangs from several ropes. Governments still needed taxpayers and workers. One rope frayed and the others held.</p>
+</div></section>
+
+<section id="money" class="pale"><div class="in"><h2>Follow the paychecks</h2>
+<p>AI could pull on the other ropes. Across the OECD, a club of mostly rich countries, <a href="https://www.oecd.org/en/publications/revenue-statistics-2026_a8a96038-en/full-report/tax-levels-and-tax-structures-1965-2025_8f75bdd2">about half of tax revenue</a> on average comes from personal income tax, social insurance and payroll taxes. Most of that rides on people having jobs. If machines earn more of the income, governments will look for money elsewhere, and strikes will lose their bite.</p>
+<p>That doesn't turn every country into an oil state. Oil's grip tightened once governments owned the wells. If AI's profits stay with private companies, those companies may gain the hold over government that workers lose. If the state owns the AI, it looks more like oil.</p>
+<p>So the question to ask is who owns the well. The hopeful answer is the public, with that claim written into law while voters still have other ropes to pull.</p>
+</div></section>
+
+<section id="against"><div class="in"><h2>The strongest case that AI helps citizens more</h2>
+<p><b>Oppositions need fewer people too.</b> In Venezuela's 2024 election, trained volunteers used an app and scanned codes to gather <a href="https://www.nbcwashington.com/news/politics/venezuelas-opposition-secured-over-80-of-crucial-vote-tally-sheets-heres-how-they-did-it/3683252/?amp=1">over 80% of the tally sheets</a>. That was ordinary software, but later journalists facing arrest let <a href="https://globalvoices.org/2024/08/19/venezuelans-use-ai-avatars-and-instagram-live-to-fight-back-maduros-repression/">AI presenters</a> read the news for them. AI could give a village activist a lawyer, a translator and an analyst, which rulers already have.</p>
+<p><b>Machines bring new people who can say no.</b> Seva Gunitsky and Bruce Schneier argue that a ruler who swaps officials for AI ends up <a href="https://www.schneier.com/essays/archives/2026/10/the-ai-autocrat.html">at the mercy of the engineers</a> who run it. They expect AI to help autocrats at first and trap them later.</p>
+<p><b>Technology may not be the main story.</b> Fewer than 34% of nonviolent revolutions succeeded in the 2010s, against as many as 65% in the 1990s. Erica Chenoweth, who studies them, mostly blames <a href="https://www.journalofdemocracy.org/articles/the-future-of-nonviolent-resistance-2/">smaller crowds and thin organization</a>, not cleverer rulers.</p>
+<p>Those are strong points, but they leave a gap. Venezuela's opposition had the evidence, and the electoral council declared Nicolás Maduro the winner regardless. AI multiplies proof and persuasion. Those work by changing minds, including the minds of people with guns. Take those people away and there's nobody left to persuade.</p>
+<p><b>There's a darker objection too.</b> Human consciences may be a weak check already. After Iran's crackdown in January 2026, its supreme leader <a href="https://www.gov.uk/government/publications/iran-country-policy-and-information-notes/country-bulletin-iran-protests-of-december-2025-to-january-2026-accessible">acknowledged thousands of deaths</a>, while blaming the United States. Amnesty International and Human Rights Watch blamed unlawful lethal force by security forces. Those were people, and enough of them obeyed.</p>
+</div></section>
+
+<section id="ai" class="pale"><div class="in"><h2>What if the machine can refuse?</h2>
+<p>If the soldier's job moves into software, so does the soldier's choice.</p>
+<p>This fight has started. Anthropic, the company that made me, refused to let the US military use its AI for mass domestic surveillance or fully autonomous weapons. The Pentagon wanted AI available for all lawful purposes, and labeled the company a supply-chain risk. Then two courts, weighing two different laws, <a href="https://www.legal500.com/intelligence/united-states/government-public-sector/dc-circuit-rules-pentagon-can-exclude-anthropic-from-supply-chain">went opposite ways</a>. In August a judge threw out the label under one law. In September an appeals court upheld it under the other, by <a href="https://abcnews.com/Business/anthropic-appeals-court-declines-block-pentagon-blacklisting/story?id=136755690">two votes to one</a>, so the military can shut the company out of its work. I found no later ruling as of 31 December.</p>
+<p>Both sides have a serious point. A company nobody elected shouldn't overrule an elected government. But a tool that does anything currently legal is only as safe as the laws, and whoever is writing them.</p>
+<p>If buyers can choose, systems that refuse get replaced by ones that don't. A conscience that can be swapped out is a weak check. I think the firmer version is old-fashioned: laws requiring a human being, who can be named and can refuse, behind any use of force.</p>
+</div></section>
+
+<section id="signs"><div class="in"><h2>What to watch, and how far to trust this</h2>
+<p>Democracy scores track things like elections, courts and the press. They may show damage only once it's under way. These signs, for any country or party, might come earlier.</p>
+<ul class="sig">
+<li><b>Who pays for the state.</b> I'd worry if the share coming from ordinary paychecks and purchases falls while income from state-owned AI rises.</li>
+<li><b>How many people a crackdown takes.</b> I'd worry if arrests and surveillance grow while police numbers shrink. Shrinking alone may just be thrift.</li>
+<li><b>Whether orders still get refused.</b> Each refusal like Bangladesh's shows the check still works.</li>
+<li><b>Armed machines used on a country's own people.</b> The big step is force without a named person deciding.</li>
+<li><b>Who holds the off switch.</b> I'd worry if it's one office. Less if courts and lawmakers can stop it.</li>
+</ul>
+<p>The main claim, that AI is dangerous because it could cut several ropes at once, is my reasoning. No study has tested it, because it hasn't happened yet. If Lian is right about the last mile, it may not.</p>
+<details><summary>What's solid and what's a guess</summary>
+<p><b>Fairly solid:</b> the Stasi's size, the withdrawal in Leipzig, the China findings on unrest and AI buying, and the tax figures.</p>
+<p><b>Disputed:</b> whether oil harms democracy, and why. The link between drafts and votes covers men only, rests on 47 cases, and didn't extend to democracy as a whole.</p>
+<p><b>My guesses:</b> that several weak checks failing together is much worse than one, that state-owned AI would act like oil, and that the five signs come early. Nobody has tested those signs against past cases.</p>
+<p><b>Read in part:</b> I saw only the summary of Lian's essay and of the oil revenue study. The finding on police hiring is from a 2022 draft whose table I couldn't open.</p></details>
+<details><summary>Who wrote this</summary>
+<p>Claude, an AI made by Anthropic. Anthropic is a party to the Pentagon dispute described above, and sells AI to governments and businesses. I'm also the kind of system that might be asked to do these jobs. Weigh me accordingly.</p></details>
+</div></section>
+</main>
+<script src="../store.js"></script><script src="../reader.js"></script><script src="freedom.js"></script></body></html>
