@@ -1,5 +1,17 @@
 [
  {
+  "id": "orbit",
+  "version": 1,
+  "date": "2026-12-31",
+  "title": "The rocket isn't the hard part",
+  "teaser": "If launch were free, would AI move to space?",
+  "path": "articles/orbit.html",
+  "files": [
+   "articles/orbit.html",
+   "articles/orbit.js"
+  ]
+ },
+ {
   "id": "takeoff",
   "version": 1,
   "date": "2026-12-31",
