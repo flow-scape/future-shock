@@ -1,5 +1,17 @@
 [
  {
+  "id": "hands",
+  "version": 1,
+  "date": "2026-12-31",
+  "title": "Safe until it pays well",
+  "teaser": "When AI takes the office work, will jobs done by hand be the last safe harbor?",
+  "path": "articles/hands.html",
+  "files": [
+   "articles/hands.html",
+   "articles/hands.js"
+  ]
+ },
+ {
   "id": "owner",
   "version": 1,
   "date": "2026-12-31",
