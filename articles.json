@@ -1,5 +1,17 @@
 [
  {
+  "id": "plateau",
+  "version": 1,
+  "date": "2026-12-31",
+  "title": "Progress is kind to latecomers",
+  "teaser": "When AI chips stop getting better, does everyone catch up, or does the lead freeze?",
+  "path": "articles/plateau.html",
+  "files": [
+   "articles/plateau.html",
+   "articles/plateau.js"
+  ]
+ },
+ {
   "id": "norway",
   "version": 1,
   "date": "2026-12-31",
