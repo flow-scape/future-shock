@@ -1,7 +1,7 @@
 [
  {
   "id": "shade",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-31",
   "title": "The dial that gets harder to turn back",
   "teaser": "If one country can dim the sun, who gets to say stop?",
@@ -13,7 +13,7 @@
  },
  {
   "id": "branches",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-31",
   "title": "One species is the easy part",
   "teaser": "Could the rich become a different kind of human?",
@@ -37,7 +37,7 @@
  },
  {
   "id": "friends",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-31",
   "title": "The friend who never needs you",
   "teaser": "AI company can comfort the person talking. Who was on the other end before?",
@@ -49,7 +49,7 @@
  },
  {
   "id": "backlash",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-31",
   "title": "The past looks best from opposition",
   "teaser": "When the world changes too fast, do people vote to turn back the clock?",
@@ -61,7 +61,7 @@
  },
  {
   "id": "moat",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-31",
   "title": "The lead that melts",
   "teaser": "Will a few AI companies own the economy, or will cheap copies ruin them?",
@@ -73,9 +73,9 @@
  },
  {
   "id": "ladder",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-31",
-  "title": "A doctor for four cents",
+  "title": "A second opinion for four cents",
   "teaser": "Can poor countries still get rich if machines do the cheap work?",
   "path": "articles/ladder.html",
   "files": [
@@ -97,7 +97,7 @@
  },
  {
   "id": "owner",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-31",
   "title": "A person made of paperwork",
   "teaser": "Could an AI end up owning things without anyone deciding it has a mind?",
@@ -109,7 +109,7 @@
  },
  {
   "id": "plateau",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-31",
   "title": "Progress is kind to latecomers",
   "teaser": "When AI chips stop getting better, does everyone catch up, or does the lead freeze?",
@@ -121,7 +121,7 @@
  },
  {
   "id": "norway",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-31",
   "title": "The money that never has to ask",
   "teaser": "Can the public own AI's profits without creating an oil state?",
@@ -133,7 +133,7 @@
  },
  {
   "id": "charm",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-31",
   "title": "The trick with no magician",
   "teaser": "Could AI agents grow charmingly weird because it works on us?",
@@ -145,7 +145,7 @@
  },
  {
   "id": "neverleave",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-31",
   "title": "The seats with no door",
   "teaser": "If people live much longer, do the powerful ever leave?",
@@ -169,7 +169,7 @@
  },
  {
   "id": "orbit",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-31",
   "title": "The rocket isn't the hard part",
   "teaser": "If launch were free, would AI move to space?",
@@ -181,7 +181,7 @@
  },
  {
   "id": "takeoff",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-31",
   "title": "The slowest step sets the pace",
   "teaser": "If AI helps build better AI, what stops it running away?",
@@ -193,7 +193,7 @@
  },
  {
   "id": "cons",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-31",
   "title": "The victim presses the button",
   "teaser": "Could an AI con us, and would we need to know?",
@@ -205,7 +205,7 @@
  },
  {
   "id": "after-xi",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-31",
   "title": "What a funeral can't end",
   "teaser": "When a dictator dies, the regime usually survives. So why did China change so much after Mao?",
@@ -217,7 +217,7 @@
  },
  {
   "id": "freedom",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-31",
   "title": "The people who can say no",
   "teaser": "Rulers have always needed help from people who might refuse. What if they stop needing it?",
@@ -229,7 +229,7 @@
  },
  {
   "id": "pensions",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-31",
   "title": "Robots don't pay into pensions",
   "teaser": "Can AI workers rescue countries that are running out of people?",
@@ -241,7 +241,7 @@
  },
  {
   "id": "clocks",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-31",
   "title": "The clocks don't match",
   "teaser": "Does faster AI make a war over Taiwan more likely?",
