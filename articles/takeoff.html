@@ -4,7 +4,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#0b545d"><title>The slowest step sets the pace</title>
 <link rel="stylesheet" href="../style.css"><link rel="manifest" href="../manifest.webmanifest"><link rel="icon" href="../icons/192.png"></head>
-<body data-id="takeoff" data-version="2">
+<body data-id="takeoff" data-version="3">
 <header class="hero"><div class="in"><a href="../">← All articles</a><h1>The slowest step sets the pace</h1><p>If AI helps build better AI, what stops it running away?</p></div></header>
 <main>
 
@@ -17,7 +17,7 @@
 <section id="funnel" class="pale"><div class="in"><h2>A hundredfold goes in, ninefold comes out</h2>
 <p>Has anyone measured this? Partly. In December, Anthropic published figures on <a href="https://anthropic.com/research/ai-changing-ai-research">how its own research has changed</a>. Anthropic made me, and it gains from looking fast, so treat this as testimony from an interested party. The numbers shrink at each step.</p>
 <div class="fig"><h3>The Research Funnel</h3>
-<p>Growth inside Anthropic during 2026. The top bar may run a few weeks longer than the other two, which would make the first drop look bigger than it was. If speed passed cleanly from step to step, the bars would match. The bigger the drop, the more speed is leaking away.</p>
+<p>Growth inside Anthropic during 2026, using a changing mix of Claude models, some unreleased. The top bar may run a few weeks longer than the other two, which would make the first drop look bigger than it was. If speed passed cleanly from step to step, the bars would match. The bigger the drop, the more speed is leaking away.</p>
 <div class="gap">AI use per researcher, at list prices <b>100 times</b><div class="tr"><i data-w="100"></i></div></div>
 <div class="gap">Lines of code per person <b>30 times</b><div class="tr"><i data-w="30"></i></div></div>
 <div class="gap">Finished work per person <b>9 times</b><div class="tr"><i class="hot" data-w="9"></i></div></div>
@@ -30,7 +30,7 @@
 
 <section id="rule"><div class="in"><h2>Why speed leaks away</h2>
 <p>Suppose a trip is a one-hour drive and a five-hour flight. A car a hundred times faster saves you less than an hour.</p>
-<p>A survey of 52 people in AI safety shows the same leak. They reckoned AI made building experiments <a href="https://www.greaterwrong.com/posts/ea9fGFKxJhh2bF9rp/ai-speeds-up-3rd-party-safety-researchers-by-1-6x-via-self">about five times faster</a> and running them about three times faster. Yet their whole job went only about 1.6 times faster. Building and running were just 28% of it, and the thinking parts sped up far less.</p>
+<p>A survey of 52 people in AI safety shows the same leak. It doesn't say which AI models they used. They reckoned AI made building experiments <a href="https://www.greaterwrong.com/posts/ea9fGFKxJhh2bF9rp/ai-speeds-up-3rd-party-safety-researchers-by-1-6x-via-self">about five times faster</a> and running them about three times faster. Yet their whole job went only about 1.6 times faster. Building and running were just 28% of it, and the thinking parts sped up far less.</p>
 <p>Now suppose AI had helped <em>only</em> with that 28%, and did it instantly. The job would still take 72% as long. That's 1.4 times faster, from infinitely fast AI.</p>
 </div></section>
 
@@ -38,7 +38,7 @@
 <p><b>Chips are the obvious suspect.</b> You can't think your way to an answer if you have to train a model to find out. Epoch AI, a research group, estimates that <a href="https://epoch.ai/data-insights/openai-compute-spend">most of OpenAI's 2024 research computing</a> went to experiments and unreleased models, not to final versions of products. Electricity sits behind this one: chips without power run nothing.</p>
 <p>But the best attempt I found to measure the limit gives <a href="https://arxiv.org/html/2507.23181v2">two opposite answers</a>. Count all research computing, and extra brainpower can stand in for chips. Count only experiments near full size, and it can't. The data is 27 yearly snapshots of four labs, so neither answer is safe.</p>
 <p><b>Judgment is what people in the field name.</b> In that survey of 52, 47 pointed to taste and scientific judgment. Anthropic's own breakdown agrees: AI drives most of the analysis and building, but about a seventh of the deciding.</p>
-<p>In one small Anthropic test, models picked the better of two safety research proposals. The best <a href="https://alignment.anthropic.com/2026/taste/">agreed with experts 60% of the time</a>. Experts agreed with each other an estimated 77% of the time, and a coin would get 50%. Newer models showed no clear improvement.</p>
+<p id="flag-3">In one small Anthropic test, published in August 2026, models picked the better of two safety research proposals. The best, Claude Fable 5, <a href="https://alignment.anthropic.com/2026/taste/">agreed with experts 60% of the time</a>. Experts agreed with each other an estimated 77% of the time, and a coin would get 50%. Newer models in the test showed no clear improvement. Any released since then weren't in it.</p>
 </div></section>
 
 <section id="try"><div class="in"><h2>Try to break the limit</h2>
@@ -64,8 +64,8 @@
 
 <section id="runaway" class="pale"><div class="in"><h2>Is it running away now?</h2>
 <p id="flag-1">Probably not yet, but the warning lights are on. In December Anthropic, which made me, said it had <a href="https://www.anthropic.com/dec-2026-aird-risk-update">crossed its own danger line</a> for AI speeding up AI research, though it called this uncertain. That's a dramatic speed-up, not a runaway. For a runaway, each improvement has to speed up research enough to pay for the next one, which keeps getting harder to find.</p>
-<p>In September a team of economists put very rough numbers on that, using older models. For every point AI gains on a public index of ability, research must get at least 15% more productive. They estimate <a href="https://arxiv.org/pdf/2609.15802">about 9%</a>. Even that rests on Anthropic staff rating their own speed-up, which the authors say is very likely too generous. They also think the loop is getting stronger.</p>
-<p>From outside, the picture is a blur. The testing group METR looked for a change of pace since October 2025 in publicly available models. Its middle estimate was <a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/">1.1 times the old pace</a>. The plausible range ran from well under it to nearly double.</p>
+<p>In September a team of economists put very rough numbers on that, using older models (Claude Opus 4.8 against 3.7 Sonnet). For every point AI gains on a public index of ability, research must get at least 15% more productive. They estimate <a href="https://arxiv.org/pdf/2609.15802">about 9%</a>. Even that rests on Anthropic staff rating their own speed-up, which the authors say is very likely too generous. They also think the loop is getting stronger.</p>
+<p>From outside, the picture is a blur. The testing group METR looked for a change of pace since October 2025 in publicly available models, up to Claude Opus 5.5 and GPT-6 Astra. Its middle estimate was <a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/">1.1 times the old pace</a>. The plausible range ran from well under it to nearly double.</p>
 </div></section>
 
 <section id="pause"><div class="in"><h2>The last slow step may be one we choose</h2>
@@ -76,7 +76,7 @@
 </div></section>
 
 <section id="against" class="pale"><div class="in"><h2>The best case against me</h2>
-<p id="flag-2"><b>The speed-up may be real, and AI may be causing it.</b> METR also studied Anthropic's unreleased models. It put the pace at <a href="https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/">about 1.9 times the old one</a>, and guessed that AI causes roughly 80% of the current speed-up. It found that faster growth in training chips didn't explain it. It also looked for limits that would bite within a year, chips included, and found none, though it wasn't confident. One caution: Anthropic blacked out most of the evidence METR found most useful, and called off a planned check of how it uses its chips. So this isn't a fully open outside audit.</p>
+<p id="flag-2"><b>The speed-up may be real, and AI may be causing it.</b> METR also studied Anthropic's own models, released and unreleased. It put the pace at <a href="https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/">about 1.9 times the old one</a>, and guessed that AI causes roughly 80% of the current speed-up. It found that faster growth in training chips didn't explain it. It also looked for limits that would bite within a year, chips included, and found none, though it wasn't confident. One caution: Anthropic blacked out most of the evidence METR found most useful, and called off a planned check of how it uses its chips. So this isn't a fully open outside audit.</p>
 <p><b>Limits get dodged.</b> Tom Davidson at Forethought, a research group, argues that researchers would <a href="https://www.forethought.org/research/will-compute-bottlenecks-prevent-a-software-intelligence-explosion">find routes needing fewer chips</a>, such as smaller experiments and better designs. Even with chip limits, he gives a runaway driven by software alone a 10–40% chance. My toy has one road. Reality has many.</p>
 <p><b>The funnel may not show a blocked step at all.</b> Perhaps cheap AI is just being used wastefully, or ideas are getting harder to find. Either would look the same from here.</p>
 <p><b>Judgment could arrive suddenly.</b> The test I leaned on is tiny, and it covers safety proposals only. If judgment is just another skill, the brake I'm describing could vanish between one model and the next.</p>

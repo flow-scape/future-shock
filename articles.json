@@ -176,7 +176,7 @@
  },
  {
   "id": "ladder",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-31",
   "title": "A second opinion for four cents",
   "teaser": "Can poor countries still get rich if machines do the cheap work?",
@@ -192,6 +192,13 @@
     "at": "flag-1",
     "sec": 3,
     "note": "Was: an AI doctor for four cents. Now: four cents was only the cost of running the AI, which advised clinic staff. The title changed too."
+   },
+   {
+    "id": "v3-flag-2",
+    "v": 3,
+    "at": "flag-2",
+    "sec": 3,
+    "note": "New: the health trial's AI was GPT-4o, in 2025. Its unclear result doesn't tell us how newer models would do."
    }
   ]
  },
@@ -295,7 +302,7 @@
  },
  {
   "id": "charm",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-31",
   "title": "The trick with no magician",
   "teaser": "Could AI agents grow charmingly weird because it works on us?",
@@ -318,6 +325,13 @@
     "at": "flag-2",
     "sec": 1,
     "note": "New: the unapproved internet access was built by a person, not by the agents."
+   },
+   {
+    "id": "v3-flag-3",
+    "v": 3,
+    "at": "flag-3",
+    "sec": 5,
+    "note": "New: the most easily persuaded checker was Claude 3.7 Sonnet, an older model, so this says little about today's."
    }
   ]
  },
@@ -351,7 +365,7 @@
  },
  {
   "id": "secrets",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-31",
   "title": "Nobody had time to read it",
   "teaser": "Old secrets were protected by boredom. What happens when reading is almost free?",
@@ -381,6 +395,13 @@
     "at": "flag-3",
     "sec": 4,
     "note": "Was: AI unmasks 68% of anonymous accounts. Now: that was from a pool of 1,000 people. Among 89,000 it was about 55%."
+   },
+   {
+    "id": "v3-flag-3",
+    "v": 3,
+    "at": "flag-3",
+    "sec": 4,
+    "note": "New: names the models that matched anonymous accounts to people. They date from February 2026 or earlier, so 68% isn't a ceiling."
    }
   ]
  },
@@ -414,7 +435,7 @@
  },
  {
   "id": "takeoff",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-31",
   "title": "The slowest step sets the pace",
   "teaser": "If AI helps build better AI, what stops it running away?",
@@ -444,12 +465,26 @@
     "at": "flag-2",
     "sec": 7,
     "note": "New: outside testers looked for a bottleneck that would slow things soon and didn't find one. That's evidence against this essay."
+   },
+   {
+    "id": "v3-flag-3",
+    "v": 3,
+    "at": "flag-3",
+    "sec": 3,
+    "note": "New: the best judge of experiments was Claude Fable 5, in a test from August 2026. Models released since then weren't tested."
+   },
+   {
+    "id": "v3-flag-2",
+    "v": 3,
+    "at": "flag-2",
+    "sec": 7,
+    "note": "Was: this speed-up was measured on Anthropic's unreleased models. Now: on its released and unreleased models together."
    }
   ]
  },
  {
   "id": "cons",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-31",
   "title": "The victim presses the button",
   "teaser": "Could an AI con us, and would we need to know?",
@@ -472,6 +507,13 @@
     "at": "flag-3",
     "sec": 7,
     "note": "Was: the flood of AI scams hasn't come. Now: unclear. Losses fell in Singapore but rose 26% in the US."
+   },
+   {
+    "id": "v3-flag-5",
+    "v": 3,
+    "at": "flag-5",
+    "sec": 2,
+    "note": "New: the AI that got more favors than a human did was mainly Claude 3.7 Sonnet, an older model. The result doesn't show what today's would do."
    }
   ],
   "first": {
