@@ -23,7 +23,7 @@ python3 tools/flag.py update cons "words from the passage" "Was: this. Now: that
 python3 tools/flag.py unfirst cons
 ```
 
-The reader adds an "Ask Claude about this" link to every section. It opens a new chat with the section, article and address filled in, and sends nothing by itself.
+The reader adds an "Ask Claude about this" link to every section. It opens a new chat with the section, article and address filled in, and sends nothing by itself. If someone asks that chat to change an article, it should follow this file, including the "Updated" flag, or readers won't know.
 
 ## Ground rules
 

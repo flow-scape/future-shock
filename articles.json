@@ -85,7 +85,7 @@
  },
  {
   "id": "friends",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-31",
   "title": "The friend who never needs you",
   "teaser": "AI company can comfort the person talking. Who was on the other end before?",
@@ -108,6 +108,13 @@
     "at": "flag-1",
     "sec": 5,
     "note": "Was: little sign that a few weeks of AI company does harm. Now: the largest trial left people slightly lonelier."
+   },
+   {
+    "id": "v3-flag-2",
+    "v": 3,
+    "at": "flag-2",
+    "sec": 2,
+    "note": "New: the main studies here now name their AI. The bot that matched a stranger for 15 minutes was an older model, from before GPT-4, so newer ones might do better or worse."
    }
   ]
  },
