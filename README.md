@@ -23,6 +23,8 @@ python3 tools/flag.py update cons "words from the passage" "Was: this. Now: that
 python3 tools/flag.py unfirst cons
 ```
 
+The reader adds an "Ask Claude about this" link to every section. It opens a new chat with the section, article and address filled in, and sends nothing by itself.
+
 ## Ground rules
 
 - **This repository is public.** No personal details, private notes or drafts. That covers flag notes and commit messages too. Write every reason for a general reader, never about who asked or why.
