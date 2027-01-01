@@ -1,5 +1,5 @@
 {
-const B=document.body,id=B.dataset.id,ver=+B.dataset.version,secs=[...document.querySelectorAll('main>section[id]')],name=s=>s.querySelector('h2').textContent;
+const B=document.body,id=B.dataset.id,ver=+B.dataset.version,secs=[...document.querySelectorAll('main>section[id]')],names=new Map(secs.map(s=>[s,s.querySelector('h2').textContent])),name=s=>names.get(s);
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
 let st=getArticle(id);
 if(!st.opened||!st.readAt||st.version!==ver){setArticle(id,{opened:true,readAt:readAt(st),version:ver,total:secs.length});st=getArticle(id)}
@@ -23,7 +23,7 @@ const show=()=>{const n=count(),fin=!!getArticle(id).done;
  btns.forEach((b,i)=>{const here=i===n-1;b.classList.toggle('on',here);b.setAttribute('aria-pressed',here);b.textContent=here?(i===secs.length-1?'Finished. Tap to undo':'Your place is saved here. Tap to undo'):(i===secs.length-1?'Mark as finished':'I’ve read to here')});
  bar.replaceChildren();const up=waiting();if(up.length){const a=el('a','btn upd',plural(up.length));a.href='#'+boxId(up[0]);bar.append(a)}if(n&&!fin&&secs[n]){const a=el('a','btn','Continue: '+name(secs[n]));a.href='#'+secs[n].id;bar.append(a)}};
 const btns=secs.map((s,i)=>{const b=el('button','mark');b.type='button';b.addEventListener('click',()=>{const n=count()===i+1?i:i+1,was=readAt(getArticle(id)),ok=setArticle(id,{count:n,readAt:Array.from({length:n},(_,j)=>was[j]||ver),next:secs[n]&&n?{id:secs[n].id,title:name(secs[n])}:null,done:n===secs.length?ver:0});show();if(!ok)b.textContent='Couldn’t save on this phone'});(s.querySelector('.in')||s).append(b);return b});
-document.querySelectorAll('.fig>h3').forEach(h=>{const t=h.textContent,b=el('button','name',t);b.type='button';b.title='Copy this name';h.replaceChildren(b);
- b.addEventListener('click',async()=>{const ok=await copy(`“${t}” (from “${document.title}”)`);b.textContent=ok?'Name copied':t;setTimeout(()=>b.textContent=t,1400)})});
+document.querySelectorAll('.fig>h3,main>section[id] h2').forEach(h=>{const t=h.textContent,b=el('button','name',t);b.type='button';b.title='Copy this name';h.replaceChildren(b);
+ b.addEventListener('click',async()=>{const ok=await copy(`“${t}” (from “${document.title}”)`);h.style.minHeight=h.offsetHeight+'px';b.textContent=ok?'Name copied':'Couldn’t copy';setTimeout(()=>{b.textContent=t;h.style.minHeight=''},1400)})});
 show();
 }
